@@ -232,17 +232,6 @@ Import it into Postman to quickly test all available endpoints (upload, process,
 
 ---
 
-## 🗺 Roadmap
-
-- [ ] Add authentication
-- [ ] Add automated tests
-- [ ] Add CI/CD pipeline
-- [ ] Support additional vector store backends
-- [ ] Add background task processing (e.g. Celery)
-- [ ] Add monitoring/observability (Prometheus/Grafana)
-
----
-
 ## 📜 License
 
 This project is licensed under the **Apache-2.0 License**. See the [LICENSE](LICENSE) file for details.
