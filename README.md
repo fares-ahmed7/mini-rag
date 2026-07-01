@@ -91,14 +91,16 @@ MINI-RAG/
 ├── src/                     # Application source code
 │   ├── main.py              # FastAPI entry point
 │   ├── models/               # SQLAlchemy models
+│   ├── assets/
+│   ├── helpers/
+│   ├── controllers/
 │   ├── routes/                # API routes/controllers
 │   └── stores/                 # LLM Factory & Vector DB Factory
 │
 ├── docker/                  # Docker Compose setup (app + PostgreSQL)
 │   └── .env.example
 │
-├── assets/
-│   └── mini-rag-app.postman_collection.json
+│   
 │
 ├── .vscode/
 ├── .env.example
